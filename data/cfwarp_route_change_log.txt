@@ -1,0 +1,4 @@
+2026-12-08T03:40:45.671Z DEBUG route-change: Routes changed:
+NewNeighbour; Destination: 172.19.0.1; 
+2026-12-08T03:40:56.931Z DEBUG route-change: Routes changed:
+NewNeighbour; Destination: 172.19.0.1; 

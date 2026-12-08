@@ -1,0 +1,20 @@
+services:
+  - name: warp-bridge
+    addr: ":1080"
+    handler:
+      type: socks5
+      chain: warp-chain
+    listener:
+      type: tcp
+
+chains:
+  - name: warp-chain
+    hops:
+      - name: hop-0
+        nodes:
+          - name: warp-proxy
+            addr: 127.0.0.1:40000
+            connector:
+              type: socks5
+            dialer:
+              type: tcp
