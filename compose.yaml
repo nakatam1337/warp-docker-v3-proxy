@@ -1,11 +1,11 @@
 services:
-  warp:
+  warp-proxy:
     build:
       context: .
       args:
         GOST_VERSION: "3.3.3"
-    image: nakatamodem/warp-docker-v3:local
-    container_name: warp
+    image: nakatamodem/warp-docker-v3-proxy:latest
+    container_name: warp-proxy
     restart: always
     # add removed rule back (https://github.com/opencontainers/runc/pull/3468)
     device_cgroup_rules:
